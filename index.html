@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+  <title>CLEX - Crew Lounge & Events</title>
+  <style>
+    /* 화면 여백 제거 및 스크롤 고정 */
+    html, body {
+      margin: 0;
+      padding: 0;
+      width: 100%;
+      height: 100%;
+      overflow: hidden; 
+      background-color: #F3F4F6; /* CLEX 배경색과 맞춤 */
+    }
+
+    /* 💡 핵심 트릭: 배너 높이만큼 컨테이너를 위로 끌어올림 */
+    .iframe-container {
+      width: 100%;
+      height: calc(100% + 30px); /* 끌어올린 만큼 아래쪽 빈 공간 채우기 */
+      margin-top: -30px; /* 배너가 가려지도록 위로 30px 이동 */
+    }
+
+    iframe {
+      width: 100%;
+      height: 100%;
+      border: none;
+    }
+  </style>
+</head>
+<body>
+
+  <div class="iframe-container">
+    <iframe src="https://script.google.com/macros/s/AKfycbw4pKu3C58yZ97amPoeWD-pl_OixbvPfGx457Hj-tBDbGnvG1_aIKMPXmA3y00C__qO/exec"></iframe>
+  </div>
+
+</body>
+</html>
